@@ -6,7 +6,7 @@ static void PrintNumbersBackwards(int n)
 {
     if (n > 0)
     {
-        Console.Write($"{n} ");
-        PrintNumbersBackwards(n - 1);
+        Console.Write($"{n} "); // Prints the current number
+        PrintNumbersBackwards(n - 1); // Recursively calls the function with n-1 until n is 0
     }
 }
