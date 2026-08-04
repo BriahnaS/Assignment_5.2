@@ -6,7 +6,7 @@ static void PrintNumbers(int n)
 {
     if (n > 0)
     {
-        PrintNumbers(n - 1); // Loads onto stack starting at n and working down to 1
+        PrintNumbers(n - 1); // Pushes numbers onto stack starting at n and working down to 1
         Console.Write($"{n} "); // Prints from the top of the stack (which is 1)
     }
 }
